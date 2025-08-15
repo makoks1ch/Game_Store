@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: Games_Store
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:1337/games_store_db
+    username: postgres
+    password: 2281337
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: none
+server:
+  port: 1488
